@@ -1,0 +1,30 @@
+body{
+    height: 100%;
+    margin: 0;
+    font-family: $fuente;
+    background-color: $color-claro;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor{
+    flex: 1;
+    padding: 40px;
+
+}
+
+.titulo{
+    text-align: center;
+    margin-bottom: 20px;
+    color: $color-blanco;
+
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+

@@ -1,0 +1,89 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(27deg, rgb(50, 67, 118) 0%, rgb(88, 107, 164) 50%);
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #324376;
+  color: #F5DD90;
+  padding: 15px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: #F5DD90;
+  color: #F68E5F;
+  font-size: 26px;
+}
+
+.contenedor {
+  padding: 20px;
+}
+.contenedor h2 {
+  color: white;
+}
+
+.grid-planes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .grid-planes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-entrenadores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .grid-entrenadores {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.card h3 {
+  color: #324376;
+}
+.card button {
+  background-color: #586BA4;
+  color: #F5DD90;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.card button:hover {
+  background-color: #F5DD90;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #324376;
+  color: #F5DD90;
+  padding: 8px;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Caveat+Brush&family=Italianno&family=Merienda:wght@300..900&family=Oldenburg&family=Schoolbell&family=Shadows+Into+Light+Two&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+
+font-family: $font;
+
+margin: 0;
+
+padding: 0;
+background-color: $color-fondo;
+
+
+height: 500%;
+
+box-sizing: border-box;
+
+}
+
+.header {
+
+@include flex-center;
+
+height: 180px;
+font-family: "Merienda";
+
+background-color: $color-tres;
+
+color: $color-titulo;
+
+padding: 15px;
+font-size: 40px;
+}
+
+.hero {
+
+@include flex-center;
+
+padding: 30px;
+text-align: center;
+
+background-color: $color-titulo;
+
+color: $color-fondo;
+
+font-size: 20px;
+
+}
+main{
+ 
+    background-color: $color-uno;
+    padding: 30px;
+    text-align: center;
+    
+
+.contenedor {
+
+padding: 20px;
+
+background-color: $color-fondo;
+
+/* h2{
+    color: $color-letra;
+}
+ */
+}
+
+}
+
+.grid-introduccion {
+
+    background-color: $color-dos;
+
+    display: grid;
+
+    /* COMPUTADORA */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+
+
+    /* TABLET */
+    @include responsive(1024px) {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    /* IPHONE / CELULAR */
+    @include responsive(768px) {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+.card{
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+
+    img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+
+}
+   
+}
+
+.menu{
+   
+   h2{
+
+     font-size: 50px;
+
+   }
+
+   p{
+    font-size: 25px;
+   }
+}
+
+.grid-menu{
+    display: grid;
+   
+     /* COMPUTADORA */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+
+
+    /* TABLET */
+    @include responsive(1024px) {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    /* IPHONE / CELULAR */
+    @include responsive(768px) {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+.card-menu{
+    background-color: $color-letra;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+    transition: .3s;
+    &:hover{
+        transform: translateY(-5px);
+
+        }
+
+    h3{
+        color: $color-fondo;
+
+    }
+
+    img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+p{
+    color: $color-tres;
+}
+    button{
+        @include boton;
+    }
+}
+
+
+
+
+.footer{
+    background-color: $color-titulo;
+    color: $color-fondo;
+    padding: 20px;
+
+}
+
+.footer-box{
+
+
+    text-align: center;
+      display: grid;
+   
+      
+       /* COMPUTADORA */
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+
+
+    /* TABLET */
+    @include responsive(1024px) {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    /* IPHONE / CELULAR */
+    @include responsive(768px) {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+}
+
+.social-icons a{
+    text-decoration: none;
+    color: $color-fondo;
+}

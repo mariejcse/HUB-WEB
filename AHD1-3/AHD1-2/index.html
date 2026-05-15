@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AHD1-1</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1>El Buen Café</h1>
+
+    </header>
+
+    <section class="hero">
+
+      <p class="introduccion">El Buen Café es un espacio creado para los amantes del auténtico café de especialidad. Seleccionamos cuidadosamente granos de alta calidad, cultivados con dedicación y preparados por expertos para ofrecer una experiencia única en cada taza.
+        
+            <br>
+            <br>
+
+Más que una cafetería, somos un lugar donde el aroma, el sabor y la pasión por el café se unen para brindar momentos especiales. Desde métodos artesanales hasta bebidas innovadoras, en El Buen Café encontrarás calidad, calidez y el verdadero sabor del café.</p>
+
+
+    </section>
+
+    <main class="contenedor">
+
+        <!-- IMAGENES -->
+
+ <h2>Disfruta del auténtico café de especialidad</h2>
+
+ <br>
+ <hr>
+ <br>
+ <br>
+
+        <section class="grid-introduccion">
+
+            <div class="card">
+                <img src="img/espacio2.jpg" alt="Café uno" class="hero-img">
+            </div>
+
+                <div class="card">
+                <img src="img/espacio3.jpg" alt="Cafe dos" class="hero-img">
+            </div>
+
+            <div class="card">
+                 <img src="img/foundry-coffee-869203.jpg" alt="Cafe tres" class="hero-img"> 
+            </div>
+        </section>
+
+        <!-- MENU -->
+
+       
+            <div class="menu">
+                <br>
+                <br>
+                <br>
+<h2>MENÚ</h2>
+
+<br>
+<hr>
+<p>Diseñamos un ambiente cómodo y moderno para que disfrutes: reuniones con amigos, momentos de estudio o trabajo o simplemente una excelente taza de café.</p>
+<br>
+<hr>
+<br>
+<br>
+
+</div>
+
+         <section class="grid-menu">
+            
+            <div class="card-menu">
+
+                <h3>Espresso Clásico</h3>
+                <img src="img/espresso.jpg" alt="Espresso">
+
+                <p>Café intenso y aromático con crema dorada y sabor equilibrado.</p>
+
+                <button onclick="pedir('ESPRESSO')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Americano</h3>
+
+                                <img src="img/americano.jpeg" alt="Americano">
+                <p>Espresso suavizado con agua caliente para una bebida ligera y elegante.</p>
+
+                <button onclick="pedir('AMERICANO')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Cappuccino</h3>
+                                <img src="img/capuccino.jpg" alt="Cappuccino">
+
+                <p>Perfecta combinación de espresso, leche vaporizada y espuma cremosa.</p>
+
+                <button onclick="pedir('CAPPUCCINO')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Latte Vainilla</h3>
+                                <img src="img/Vainilla-Latte.jpg" alt="Latte">
+
+                <p>Café suave con leche cremosa y un toque delicado de vainilla.</p>
+
+                <button onclick="pedir('LATTE')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Mocha Chocolate</h3>
+                                <img src="img/mocha.jpg" alt="Mocha">
+
+                <p>Mezcla irresistible de espresso, chocolate y leche espumosa.</p>
+
+                <button onclick="pedir('MOCHA')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Flat White</h3>
+                                <img src="img/flat-white.png" alt="Flat">
+
+                <p>Espresso doble con microespuma sedosa para un sabor más intenso.</p>
+
+                <button onclick="pedir('FLAT')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Caramel Macchiato</h3>
+                                <img src="img/caramel.jpg" alt="Caramel">
+
+                <p>Latte con notas de caramelo y un acabado dulce y equilibrado.</p>
+
+                <button onclick="pedir('CARAMEL')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Cold Brew</h3>
+                                <img src="img/cold.jpeg" alt="Cold">
+
+                <p>Café infusionado en frío durante horas para un sabor fresco y suave.</p>
+
+                <button onclick="pedir('COLD')">Pedir</button>
+
+            </div>
+
+            <div class="card-menu">
+
+                <h3>Affogato</h3>
+                                <img src="img/affogato.jpg" alt="Affogato">
+
+                <p>Helado de vainilla bañado con espresso caliente, perfecto para cerrar el día.</p>
+
+                <button onclick="pedir('AFFOGATO')">Pedir</button>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+     <!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Contacto -->
+        <div class="footer-box">
+            <h4>Contacto</h4>
+
+            <p>📍 Dirección: Calle Principal #123
+                <br>
+            📱​ Teléfono: +57 300 000 0000
+            <br>
+            ​📨​ Email: contacto@elbuen cafe.com</p>
+        </div>
+
+        <hr>
+        <!-- Redes Sociales -->
+        <div class="footer-box">
+            <h4>Síguenos</h4>
+
+           <div class="social-icons">
+
+    <a href="#">
+        <i class="fa-brands fa-facebook-f"></i> Facebook
+    </a>
+
+    <a href="#">
+        <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+
+    <a href="#">
+        <i class="fa-brands fa-tiktok"></i> TikTok
+    </a>
+
+</div>
+        </div>
+
+    </div>
+    <hr>
+
+    <!-- Parte inferior -->
+    <div class="footer-box">
+        <p>© 2026 El Buen Café | Todos los derechos reservados</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

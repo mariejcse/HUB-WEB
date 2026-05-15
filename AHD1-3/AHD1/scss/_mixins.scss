@@ -1,0 +1,32 @@
+/* ELEMENTOS ESTRUCTURADOS */
+
+
+@mixin flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin boton{
+    background-color: $color-secundario;
+    color: $color-primario;
+    border: none;
+    padding: 10px;
+    //CAMBIA EL TIPO DE FLECHA DEL PUNTERO DEL MOUSE
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+
+    /* SIGNIFICA QUE TAMBIEN LE VAMOS A AGREGAR EL & */
+    &:hover{
+        background-color: $color-beige;
+    }
+}
+
+@mixin responsive($size){ 
+    @media(max-width: $size){
+        @content;
+    }
+}
+
+
